@@ -3,9 +3,9 @@ spring:
     name: et-backend
 
   datasource:
-    url: ${DB_URL:jdbc:postgresql://localhost:5432/et_db}
-    username: ${DB_USERNAME:admin}
-    password: ${DB_PASSWORD:admin}
+    url: jdbc:postgresql://localhost:5433/et_db
+    username: postgres
+    password: Pallavi
 
   jpa:
     hibernate:
@@ -13,7 +13,7 @@ spring:
     database-platform: org.hibernate.dialect.PostgreSQLDialect
 
 jwt:
-  secret-key: ${JWT_KEY:8++ThdrQ62Yvt7qzsuU+GnJnalFL24Px6Oe6cVqJ0jc=}
+  secret-key: 8++ThdrQ62Yvt7qzsuU+GnJnalFL24Px6Oe6cVqJ0jc=
   expiration-time-access-token: 6000
 
 debug: false
